@@ -1,0 +1,4 @@
+source_id,organisation,data_category,source_type,url
+SRC001,Take-Two Interactive,GTA VI commercial performance,Official company announcement,https://www.take2games.com/ir
+SRC002,US SEC,Historical financial reporting,Regulatory filing,https://www.sec.gov/edgar/browse/?CIK=946581
+SRC003,Newzoo,Gaming industry market data,Industry research,https://newzoo.com/key-numbers
